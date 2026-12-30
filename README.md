@@ -1,6 +1,6 @@
 # Nusantara 10 for the ASUS ZenFone Max M1 (X00P / X00PD)
 
-An **unofficial** Nusantara Project Android 10 ROM with Linux 4.9. This repository holds the ROM releases and the
+An **unofficial** Nusantara Project Android 10 ROM with Linux 4.9 or 4.19. This repository holds the ROM releases and the
 source manifest.
 
 > [!WARNING]
@@ -9,7 +9,8 @@ source manifest.
 ## Download
 
 Get the ROM and its changelog from the [releases page](https://github.com/xyzsteven/manifest_asus_X00PD/releases).
-The zip that ends in `-KSU` includes KernelSU-Next, the other one has no root.
+A zip with `-4.19` in its name has the Linux 4.19 kernel, the others have 4.9. A zip that ends in `-KSU` includes
+KernelSU-Next, the others have no root.
 
 ## Install
 
@@ -26,16 +27,18 @@ What works is listed in the [device tree README](https://github.com/xyzsteven/de
 | [device_asus_X00PD](https://github.com/xyzsteven/device_asus_X00PD) | Device tree and ROM patches |
 | [vendor_asus_X00PD](https://github.com/xyzsteven/vendor_asus_X00PD) | Vendor files |
 | [kernel_asus_X00PD-4.9](https://github.com/xyzsteven/kernel_asus_X00PD-4.9) | Linux 4.9 kernel |
+| [kernel_asus_X00PD-4.19](https://github.com/xyzsteven/kernel_asus_X00PD-4.19) | Linux 4.19 kernel |
 | [tools_asus_X00PD](https://github.com/xyzsteven/tools_asus_X00PD) | Build and test scripts |
 
 ## Manifest
 
-The [Nusantara Project manifest](https://github.com/NusantaraProject-ROM/android_manifest), branch `10`, with two extra files:
+The [Nusantara Project manifest](https://github.com/NusantaraProject-ROM/android_manifest), branch `10`, with three extra files:
 
 | File | Purpose |
 |---|---|
 | `nad-10-pinned.xml` | All 727 source repositories at the exact commits of the tested build from 28 December 2026 |
 | `x00pd.xml` | Local manifest that adds the device tree, the vendor files and the 4.9 kernel |
+| `x00pd-4.19.xml` | The same for the 4.19 build; use it in place of `x00pd.xml` |
 
 ## Getting the source
 
@@ -58,7 +61,8 @@ and how to build.
 
 - [Nusantara Project](https://github.com/NusantaraProject-ROM) for the ROM and its manifest
 - [CorvusRom-Devices](https://github.com/CorvusRom-Devices) and the earlier X00P maintainers for the device tree and vendor files
-- [danascape](https://github.com/danascape) for the StormBreaker X00P 4.9 kernel tree
+- [danascape](https://github.com/danascape) for the StormBreaker X00P 4.9 and 4.19 kernel trees
+- [Mi-Thorium](https://github.com/Mi-Thorium) for the MSM8937 4.19 kernel and drivers
 - [KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) for the root support
 - LineageOS and the Android Open Source Project
 - [Claude](https://claude.com/claude-code) by Anthropic for help with debugging, development and documentation
