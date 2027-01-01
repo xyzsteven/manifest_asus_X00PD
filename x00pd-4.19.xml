@@ -3,7 +3,7 @@
      The ROM is compiled against the 4.9 headers; the 4.19 kernel is built separately. -->
 <manifest>
   <remote name="x00pd" fetch="https://github.com/xyzsteven/" />
-  <project name="device_asus_X00PD" path="device/asus/X00P" remote="x00pd" revision="x00pd-4.19" />
-  <project name="vendor_asus_X00PD" path="vendor/asus/X00P" remote="x00pd" revision="x00pd-4.19" clone-depth="1" />
+  <project name="device_asus_X00PD" path="device/asus/X00P" remote="x00pd" revision="nad-10-4.19" />
+  <project name="vendor_asus_X00PD" path="vendor/asus/X00P" remote="x00pd" revision="nad-10-4.19" clone-depth="1" />
   <project name="kernel_asus_X00PD-4.9" path="kernel/asus/X00P" remote="x00pd" revision="x00pd-4.9-ksu" clone-depth="1" />
 </manifest>
